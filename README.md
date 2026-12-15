@@ -34,7 +34,7 @@ Zustand для управления состоянием. GramJS отвечае�
 4. Скопируйте выданные `api_id` и `api_hash`
 
 Затем:
-git clone git@github.com:yazekia/Telegram-Lite.git
+git clone git@github.com:snegcase/Telegram-Lite.git
 cd Telegram-Lite
 npm install
 cp .env.example .env.local
